@@ -1,0 +1,21 @@
+# Ignore trained models
+Mental Health Sentiment/api/model/
+*.safetensors
+*.pt
+*.bin
+*.pkl
+
+#Datasets
+data/
+*.csv
+*.zip
+
+#Models
+models/
+*.pkl
+*.bin
+*.pt
+
+#python cache
+__pycache__/
+.ipynb_checkpoints/
